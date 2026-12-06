@@ -70,6 +70,8 @@ map("n", "<leader>gt", "<cmd>Telescope git_status<CR>", { desc = "telescope git 
 
 -- diffview (git diffs, merge conflicts, file history)
 map("n", "<leader>gd", "<cmd>DiffviewOpen<CR>", { desc = "git diff against index (diffview)" })
+vim.api.nvim_create_user_command("GitCompare", function() require("configs.gitCompare").open() end, {})
+map("n", "<leader>gc", "<cmd>GitCompare<CR>", { desc = "compare git commits (telescope + diffview)" })
 
 -- theme switcher (themery: list of every colourscheme, live preview, persists the pick)
 map("n", "<leader>th", "<cmd>Themery<CR>", { desc = "pick theme (themery)" })
