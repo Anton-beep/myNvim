@@ -14,5 +14,11 @@ return {
   -- optional; the file panel uses icons (use_icons defaults to true)
   dependencies = { "nvim-tree/nvim-web-devicons" },
   -- upstream defaults: diff2_horizontal layout, enhanced_diff_hl off, index watching on
-  opts = {},
+  opts = {
+    view = {
+      default = {
+        winbar_info = true,
+      },
+    },
+  },
 }

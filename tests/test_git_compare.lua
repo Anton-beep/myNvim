@@ -88,6 +88,11 @@ local T = MiniTest.new_set({
   },
 })
 
+T["enables revision labels for commit comparisons"] = function()
+  local spec = require("plugins.diffview")
+  eq(vim.tbl_get(spec.opts, "view", "default", "winbar_info"), true)
+end
+
 T["selects base and target without checking out"] = function()
   require("configs.gitCompare").open()
   eq(#pickers, 1)
