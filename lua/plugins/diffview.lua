@@ -20,5 +20,12 @@ return {
         winbar_info = true,
       },
     },
+    keymaps = {
+      -- `q` leaves the entire diffview; `actions.close` (upstream's `q` in the option and help
+      -- panels) would only hide the focused panel
+      view = { { "n", "q", "<Cmd>DiffviewClose<CR>", { desc = "Exit the diffview" } } },
+      file_panel = { { "n", "q", "<Cmd>DiffviewClose<CR>", { desc = "Exit the diffview" } } },
+      file_history_panel = { { "n", "q", "<Cmd>DiffviewClose<CR>", { desc = "Exit the diffview" } } },
+    },
   },
 }
